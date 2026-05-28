@@ -17,4 +17,10 @@ class AppTypography {
     height: 1.35,
   );
 
+  static const TextStyle sans18BoldButton = TextStyle(
+    fontFamily: _fontFamily,
+    fontSize: 16,
+    fontWeight: FontWeight.w700,
+    letterSpacing: 0.2,
+  );
 }

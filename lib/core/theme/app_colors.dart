@@ -9,6 +9,10 @@ class AppColors {
   static const Color textSecondary = Color(0xFFC7CBD1);
   static const Color headerButtonBg = Color(0x66303238);
   static const Color headerButtonBorder = Color(0x4DFFFFFF);
+  static const Color buttonGradientStart = Color(0xFF38851B);
+  static const Color textButton = Color(0xFFFFFFFF);
+  
+
 
 
 

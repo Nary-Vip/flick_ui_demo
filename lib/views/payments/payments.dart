@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:naresh_payment/views/widgets/action_button.dart';
 import 'package:naresh_payment/views/widgets/dotted_bg.dart';
 import 'package:naresh_payment/views/widgets/header_icon_button.dart';
 
@@ -22,11 +23,16 @@ class _AddMoneyPageState extends State<AddMoneyPage> {
             child: DottedGridBackground(height: 400),
           ),
           SafeArea(
-            child: Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            child: Column(
               children: [
-                HeaderIconButton(icon: Icons.arrow_back_ios_new, onTap: () {}),
-                HeaderIconButton(icon: Icons.settings_outlined, onTap: () {}),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    HeaderIconButton(icon: Icons.arrow_back_ios_new, onTap: () {}),
+                    HeaderIconButton(icon: Icons.settings_outlined, onTap: () {}),
+                  ],
+                ),
+                PrimaryButton()
               ],
             ),
           ),
