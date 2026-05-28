@@ -7,5 +7,5 @@ class AppAssets {
       'assets/images/claim_gift_card_icon.png';
   static const String dottedPatternBg = 'assets/images/dotted_pattern_bg.png';
   static const String blinkitWallet = 'assets/images/blinkit_wallet.png';
-  static const String confetti = 'assets/images/confetti.json';
+  static const String confetti = 'assets/lottie/confetti.json';
 }

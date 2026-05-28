@@ -35,4 +35,26 @@ class AppTypography {
     fontSize: 11,
     fontWeight: FontWeight.w400,
   );
+
+  static const TextStyle sans26ExtraBold = TextStyle(
+    fontFamily: _fontFamily,
+    fontSize: 26,
+    fontWeight: FontWeight.w800,
+    letterSpacing: -0.5,
+  );
+
+  static const TextStyle sans40Black = TextStyle(
+    fontFamily: _fontFamily,
+    fontSize: 40,
+    fontWeight: FontWeight.w900,
+    letterSpacing: 8.0,
+  );
+
+  static const TextStyle sans32Black = TextStyle(
+    fontFamily: _fontFamily,
+    fontSize: 32,
+    fontWeight: FontWeight.w900,
+    height: 1.2,
+    letterSpacing: 0.2,
+  );
 }
