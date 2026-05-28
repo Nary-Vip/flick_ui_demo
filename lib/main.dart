@@ -14,7 +14,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Naresh Money',
+      title: 'Naresh',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.darkTheme,
       home: const AddMoneyPage(),
