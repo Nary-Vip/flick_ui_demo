@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:naresh_payment/views/widgets/dotted_bg.dart';
 import 'package:naresh_payment/views/widgets/header_icon_button.dart';
 
 class AddMoneyPage extends StatefulWidget {
@@ -12,11 +13,23 @@ class _AddMoneyPageState extends State<AddMoneyPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Row(
-        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+      body: Stack(
         children: [
-          HeaderIconButton(icon: Icons.arrow_back_ios_new, onTap: () {}),
-          HeaderIconButton(icon: Icons.settings_outlined, onTap: () {}),
+          const Positioned(
+            top: 0,
+            left: 0,
+            right: 0,
+            child: DottedGridBackground(height: 400),
+          ),
+          SafeArea(
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                HeaderIconButton(icon: Icons.arrow_back_ios_new, onTap: () {}),
+                HeaderIconButton(icon: Icons.settings_outlined, onTap: () {}),
+              ],
+            ),
+          ),
         ],
       ),
     );
