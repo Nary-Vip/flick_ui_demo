@@ -4,4 +4,9 @@ class AppColors {
   static const Color backgroundEnd = Color(0xFF0F1012);
   static const Color primaryButton = Color(0xFF2C6914);
   static const Color cardBackground = Color(0xFF303238);
+  static const Color cardBorder = Color(0xFF42454D);
+  static const Color textPrimary = Color(0xFFFFFFFF);
+  static const Color textSecondary = Color(0xFFC7CBD1);
+
+  
 }
