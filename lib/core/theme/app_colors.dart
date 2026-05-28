@@ -7,6 +7,10 @@ class AppColors {
   static const Color cardBorder = Color(0xFF42454D);
   static const Color textPrimary = Color(0xFFFFFFFF);
   static const Color textSecondary = Color(0xFFC7CBD1);
+  static const Color headerButtonBg = Color(0x66303238);
+  static const Color headerButtonBorder = Color(0x4DFFFFFF);
+
+
 
   
 }
