@@ -1,4 +1,4 @@
-package com.example.naresh_payment
+package com.flicktv.naresh
 
 import io.flutter.embedding.android.FlutterActivity
 
