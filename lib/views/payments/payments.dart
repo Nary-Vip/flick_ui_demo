@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:naresh_payment/views/widgets/action_button.dart';
+import 'package:naresh_payment/views/widgets/claim_gift_card.dart';
 import 'package:naresh_payment/views/widgets/dotted_bg.dart';
 import 'package:naresh_payment/views/widgets/header_icon_button.dart';
 
@@ -32,7 +33,9 @@ class _AddMoneyPageState extends State<AddMoneyPage> {
                     HeaderIconButton(icon: Icons.settings_outlined, onTap: () {}),
                   ],
                 ),
-                PrimaryButton()
+                PrimaryButton(),
+                SizedBox(height: 20),
+                ClaimGiftCardTile()
               ],
             ),
           ),

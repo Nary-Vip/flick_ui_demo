@@ -11,6 +11,12 @@ class AppColors {
   static const Color headerButtonBorder = Color(0x4DFFFFFF);
   static const Color buttonGradientStart = Color(0xFF38851B);
   static const Color textButton = Color(0xFFFFFFFF);
+  static const Color arrowIcon = Color(0xFFB0B3BC);
+
+  static const Color giftCardIconBg = Color(0xFF2C2415);
+  static const Color giftCardIconBorder = Color(0xFF533F1E);
+
+
   
 
 

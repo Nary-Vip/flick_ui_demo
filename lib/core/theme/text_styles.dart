@@ -23,4 +23,16 @@ class AppTypography {
     fontWeight: FontWeight.w700,
     letterSpacing: 0.2,
   );
+
+  static const TextStyle sans15Bold = TextStyle(
+    fontFamily: _fontFamily,
+    fontSize: 14,
+    fontWeight: FontWeight.w700,
+  );
+
+  static const TextStyle sans12Regular = TextStyle(
+    fontFamily: _fontFamily,
+    fontSize: 11,
+    fontWeight: FontWeight.w400,
+  );
 }
