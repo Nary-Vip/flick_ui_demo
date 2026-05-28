@@ -1,17 +1,19 @@
 # Naresh
 
-A new Flutter project.
+This application is a basic static page of a payment interface, designed to demonstrate a polished user interface along with a few subtle entrance animations and a confetti effect.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+To run this application locally, please follow these steps:
 
-A few resources to get you started if this is your first Flutter project:
+1. Fetch dependencies:
+   ```bash
+   flutter pub get
+   ```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+2. Run the application:
+   ```bash
+   flutter run
+   ```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Thank You
